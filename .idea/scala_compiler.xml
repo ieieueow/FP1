@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ScalaCompilerConfiguration">
+    <option name="separateProdTestSources" value="true" />
+    <profile name="sbt 1" modules="lab2,lab2.main,lab2.test,transfer-manager,transfer-manager.main,transfer-manager.test" />
+  </component>
+</project>

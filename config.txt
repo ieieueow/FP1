@@ -1,0 +1,16 @@
+workDirectory=transfer-work
+logFile=transfer.log
+defaultPartSize=2GB
+minimumPartSize=100KB
+reservedSpacePerMedia=500MB
+verifyAfterWrite=true
+checksumAlgorithm=SHA-256
+overwriteMode=ask
+preserveEmptyDirectories=true
+fileNameTemplate={setName}.part{number}
+manifestFile=manifest.txt
+mediaDescriptorFile=media-info.txt
+archiveEnabled=false
+archiveCommand=7z
+archiveFormat=7z
+compressionLevel=0
